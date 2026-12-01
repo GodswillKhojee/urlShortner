@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "78762742e05bac88",
+    "type": "split",
+    "children": [
+      {
+        "id": "00da74d84894a582",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6e260f2525f3a24f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Readme.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Readme"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "74c5de33b0874fbf",
+    "type": "split",
+    "children": [
+      {
+        "id": "c93e5be474c12a6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3901cb9b462f2f79",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b72b0d500a7cfd3f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fb34104079518428",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "53215c5c58b6849c",
+    "type": "split",
+    "children": [
+      {
+        "id": "d1191c0adf489760",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94fbeb0e2324f2ca",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Readme.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "67d99aba3be9c0fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Readme.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0def4f7830cbaf67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "11a2d8f4cca3cb9a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "be58d9ae7382b88d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Readme.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6e260f2525f3a24f",
+  "lastOpenFiles": [
+    "images/Pasted image 20261202033447.png",
+    "atlas-credentials.env",
+    "config/default.json",
+    "config/db.js",
+    "config",
+    "images",
+    "images/Pasted image 20261202030601.png",
+    "server.js",
+    "node_modules/fsevents",
+    "node_modules/minimatch/dist/commonjs/unescape.d.ts",
+    "node_modules/minimatch/dist/commonjs/index.d.ts",
+    "node_modules/minimatch/dist/commonjs/escape.d.ts",
+    "node_modules/minimatch/README.md",
+    "node_modules/minimatch/LICENSE.md",
+    "node_modules/nodemon/README.md",
+    "node_modules/brace-expansion/README.md",
+    "node_modules/balanced-match/README.md",
+    "node_modules/balanced-match/LICENSE.md",
+    "node_modules/pstree.remy/README.md",
+    "node_modules/picomatch/README.md",
+    "node_modules/braces/README.md",
+    "node_modules/chokidar/README.md",
+    "node_modules/undefsafe/README.md",
+    "node_modules/touch/README.md",
+    "node_modules/simple-update-notifier/README.md",
+    "node_modules/supports-color/readme.md",
+    "node_modules/is-binary-path/readme.md",
+    "node_modules/glob-parent/README.md",
+    "node_modules/binary-extensions/readme.md",
+    "node_modules/anymatch/README.md",
+    "node_modules/is-glob/README.md",
+    "node_modules/glob-parent/CHANGELOG.md",
+    "node_modules/normalize-path/README.md",
+    "node_modules/readdirp/README.md",
+    "node_modules/to-regex-range/README.md",
+    "node_modules/fill-range/README.md",
+    "node_modules/has-flag/readme.md"
+  ]
+}
