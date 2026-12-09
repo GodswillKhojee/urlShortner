@@ -121,5 +121,6 @@ after this run
 npm start
 ```
 output should look like this
+
 ![[Pasted image 20261202033447.png]]
 
