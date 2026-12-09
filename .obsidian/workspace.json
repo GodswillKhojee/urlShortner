@@ -191,6 +191,8 @@
   },
   "active": "6e260f2525f3a24f",
   "lastOpenFiles": [
+    "file:/home/godswillkhojee/Downloads/README.md",
+    "Readme.md",
     "images/Pasted image 20261202033447.png",
     "atlas-credentials.env",
     "config/default.json",
@@ -226,7 +228,6 @@
     "node_modules/normalize-path/README.md",
     "node_modules/readdirp/README.md",
     "node_modules/to-regex-range/README.md",
-    "node_modules/fill-range/README.md",
-    "node_modules/has-flag/readme.md"
+    "node_modules/fill-range/README.md"
   ]
 }
