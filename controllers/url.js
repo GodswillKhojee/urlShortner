@@ -16,28 +16,32 @@ async function handleGenerateNewShortURL(req, res) {
             redirectURL: body.url,
             visitHistory: [],
         });
-        return res.json({ id: shortID });
+        const urls = await URL.find({});
+        return res.render("home", {
+            id: shortID,
+            urls,
+            baseUrl: `${req.protocol}://${req.get("host")}`
+        });
     } catch (error) {
         console.error("Failed to create short URL", error);
         return res.status(500).json({ error: "Failed to create short URL" });
     }
 }
 async function handleGetAnalytics(req, res) {
-    try{
+    try {
         const shortId = req.params.shortId;
         const result = await URL.findOne({ shortId });
-        if(!result){
-            return res.status(404).json({ error : "short url not found"});
+        if (!result) {
+            return res.status(404).json({ error: "short url not found" });
         }
-    
+
         return res.json({
             totalClicks: result.visitHistory.length,
             analytics: result.visitHistory,
         })
 
     }
-    catch(error)
-    {
+    catch (error) {
         console.error("Failed to get the details of url", error);
         return res.status(500).json({ error: "Failed to get the details of url" });
     }

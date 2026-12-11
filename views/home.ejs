@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hey from server side</h1>
+    <% if (locals.id) { %>
+     <p>url generated :<a href="<%= baseUrl %>/<%= id %>"><%= baseUrl %>/<%= id %></a></p>
+    <% } %>
+    <form method="POST" action="/url" >
+        <label> enter your original url</label>
+        <input type="text" name="url" placeholder="your link here">
+        <button type="submit">submit</button>
+    </form>
+    <div>
+        <% if (locals.urls) { %>
+            <table>
+                <thead>
+                    <tr>
+                        <th>s.no</th>
+                        <th>shortID</th>
+                        <th>redirects</th>
+                        <th>clicks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <% urls.forEach((url, index) => { %>
+                        <tr>
+                            <td><%= index + 1 %></td>
+                            <td><%= url.shortId %></td>
+                            <td><%= url.redirectURL %></td>
+                            <td><%= url.visitHistory.length %></td>
+                        </tr>
+                    <% }); %>
+                </tbody>
+            </table>
+        <% } %>
+    </div>
+
+</body>
+</html>

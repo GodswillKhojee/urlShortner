@@ -1,13 +1,30 @@
 const express = require("express");
 const app = express();
+const path = require("path");
 const urlRoutes = require("./routes/url.js");
 const URL = require("./models/url.js");
-
+const staticRouter = require("./routes/staticRoutes.js");
 const { connectToMongoDB } = require("./connection.js");
 
 connectToMongoDB("mongodb://127.0.0.1:27017/url_shortener").then(() => console.log("mongo connected"));
 app.use(express.json());
+app.use(express.urlencoded({extended : false}));
+
 app.use("/url", urlRoutes);
+app.use("/",staticRouter);
+
+// ejs 
+app.set("view engine", "ejs")
+app.set("views",path.resolve('./views'));
+
+app.get('/test',async(req,res)=>{
+    const allURLs = await URL.find({});
+    return res.render("home",{
+        urls : allURLs,
+    });
+})
+
+
 
 app.get('/:shortId', async (req, res) => {
     try {
